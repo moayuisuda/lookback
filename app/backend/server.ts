@@ -102,7 +102,8 @@ const ensureStorageDirs = async (root: string) => {
 
 import { DEFAULT_COMMAND_FILES } from "../shared/constants";
 
-const DEFAULT_COMMAND_RUNTIME_DIRS = new Set(["node_modules"]);
+// 内置 command 源码每次启动都会覆盖同步；运行时缓存由各自的内容签名负责失效。
+const DEFAULT_COMMAND_RUNTIME_DIRS = new Set(["node_modules", ".lookback-esm"]);
 
 const syncDefaultCommandDirectory = async (srcPath: string, destPath: string) => {
   await withFileLocks([srcPath, destPath], async () => {
