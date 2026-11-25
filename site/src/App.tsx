@@ -2,8 +2,9 @@ import { useEffect } from "react";
 import { useSnapshot } from "valtio";
 import { DeveloperPage } from "./components/DeveloperPage";
 import { FEATURE_LIST } from "./data/features";
-import { PICAPTAIN_FEATURE_LIST } from "./data/picaptainFeatures";
+import { PICPIN_FEATURE_LIST } from "./data/picpinFeatures";
 import { useT } from "./i18n/useT";
+import { t as translate } from "./i18n/t";
 import {
   LATEST_RELEASE_PAGE,
   getCommandMarketDisplay,
@@ -17,13 +18,37 @@ function App() {
   const snap = useSnapshot(siteState);
 
   useEffect(() => {
+    if (snap.route !== "/picpin") return;
+    const previousTitle = document.title;
+    const description = document.querySelector<HTMLMetaElement>('meta[name="description"]');
+    const previousDescription = description?.content ?? "";
+    const favicon = document.querySelector<HTMLLinkElement>('link[rel="icon"]');
+    const previousFavicon = favicon?.href ?? "";
+    const previousFaviconType = favicon?.type ?? "";
+    document.title = translate(locale, "picpin.pageTitle");
+    if (description) description.content = translate(locale, "picpin.desc");
+    if (favicon) {
+      favicon.href = "/picpin.svg";
+      favicon.type = "image/svg+xml";
+    }
+    return () => {
+      document.title = previousTitle;
+      if (description) description.content = previousDescription;
+      if (favicon) {
+        favicon.href = previousFavicon;
+        favicon.type = previousFaviconType;
+      }
+    };
+  }, [snap.route, locale]);
+
+  useEffect(() => {
     // 先显示本地版本，随后异步刷新为最新 release 版本。
     siteActions.setLocalVersion(sitePackage.version);
     siteActions.syncRouteFromLocation();
     const onHashChange = () => siteActions.syncRouteFromLocation();
     window.addEventListener("hashchange", onHashChange);
     void siteActions.loadLatestRelease();
-    void siteActions.loadPiCaptainRelease();
+    void siteActions.loadPicPinRelease();
     return () => {
       window.removeEventListener("hashchange", onHashChange);
     };
@@ -47,8 +72,8 @@ function App() {
     window.location.assign(downloadUrl);
   }
 
-  function downloadPiCaptainWindowsInstaller() {
-    window.location.assign(siteState.picaptainDownloadUrl);
+  function downloadPicPinWindowsInstaller() {
+    window.location.assign(siteState.picpinDownloadUrl);
   }
 
   useEffect(() => {
@@ -112,13 +137,13 @@ function App() {
           <button
             type="button"
             className={
-              snap.route === "/picaptain"
+              snap.route === "/picpin"
                 ? "topbar-nav-btn active"
                 : "topbar-nav-btn"
             }
-            onClick={() => siteActions.goToRoute("/picaptain")}
+            onClick={() => siteActions.goToRoute("/picpin")}
           >
-            {t("nav.picaptain")}
+            {t("nav.picpin")}
           </button>
           <button
             type="button"
@@ -422,44 +447,48 @@ function App() {
           <DeveloperPage />
         ) : (
           <section
-            className="picaptain-page"
-            aria-labelledby="picaptain-title"
+            className="picpin-page"
+            aria-labelledby="picpin-title"
           >
-            <div className="picaptain-copy">
-              <p className="picaptain-badge">{t("picaptain.badge")}</p>
-              <h2 id="picaptain-title">{t("picaptain.title")}</h2>
-              <p className="picaptain-subtitle">{t("picaptain.subtitle")}</p>
-              <p className="picaptain-desc">{t("picaptain.desc")}</p>
+            <div className="picpin-copy">
+              <p className="picpin-badge">
+                <img src="/picpin.svg" className="picpin-logo" alt="" aria-hidden="true" />
+                {t("picpin.badge")}
+              </p>
+              <h2 id="picpin-title">{t("picpin.title")}</h2>
+              <p className="picpin-subtitle">{t("picpin.subtitle")}</p>
+              <p className="picpin-desc">{t("picpin.desc")}</p>
               <div
-                className="picaptain-pill-list"
-                aria-label={t("picaptain.pillAria")}
+                className="picpin-pill-list"
+                aria-label={t("picpin.pillAria")}
               >
-                <span>{t("picaptain.pill.local")}</span>
-                <span>{t("picaptain.pill.tag")}</span>
-                <span>{t("picaptain.pill.search")}</span>
+                <span>{t("picpin.pill.local")}</span>
+                <span>{t("picpin.pill.tag")}</span>
+                <span>{t("picpin.pill.search")}</span>
               </div>
               <ul
-                className="picaptain-feature-list"
-                aria-label={t("picaptain.featureAria")}
+                className="picpin-feature-list"
+                aria-label={t("picpin.featureAria")}
               >
-                {PICAPTAIN_FEATURE_LIST.map((feature) => (
-                  <li key={feature.id} className="picaptain-feature-item">
+                {PICPIN_FEATURE_LIST.map((feature) => (
+                  <li key={feature.id} className="picpin-feature-item">
                     <h3>{t(feature.titleKey)}</h3>
                     <p>{t(feature.descKey)}</p>
                   </li>
                 ))}
               </ul>
-              <div className="picaptain-actions">
+              <div className="picpin-actions">
                 <button
                   type="button"
                   className="hero-btn primary"
-                  onClick={downloadPiCaptainWindowsInstaller}
+                  onClick={downloadPicPinWindowsInstaller}
                 >
-                  {`${t("picaptain.download")} ${t("hero.version", { version: snap.picaptainReleaseVersion })}`}
+                  {t("picpin.download")}
+                  {snap.picpinReleaseVersion && ` ${t("hero.version", { version: snap.picpinReleaseVersion })}`}
                 </button>
                 <a
                   className="download-guide-release"
-                  href={snap.picaptainReleasePage}
+                  href={snap.picpinReleasePage}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -468,14 +497,14 @@ function App() {
               </div>
             </div>
 
-            <figure className="picaptain-preview">
+            <figure className="picpin-preview">
               <img
-                src="/picaptain-preview.webp"
-                alt={t("picaptain.imageAlt")}
+                src="/picpin-preview.png"
+                alt={t("picpin.imageAlt")}
               />
               <figcaption>
-                <strong>{t("picaptain.previewTitle")}</strong>
-                <span>{t("picaptain.previewDesc")}</span>
+                <strong>{t("picpin.previewTitle")}</strong>
+                <span>{t("picpin.previewDesc")}</span>
               </figcaption>
             </figure>
           </section>

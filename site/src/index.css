@@ -1397,7 +1397,7 @@ body {
   line-height: 1.7;
 }
 
-.picaptain-page {
+.picpin-page {
   position: relative;
   margin-top: 10px;
   border-radius: 26px;
@@ -1416,7 +1416,7 @@ body {
   animation: fade-up 0.58s ease both;
 }
 
-.picaptain-page::before {
+.picpin-page::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -1429,13 +1429,16 @@ body {
   mask-image: radial-gradient(circle at 72% 44%, black 0%, transparent 68%);
 }
 
-.picaptain-copy {
+.picpin-copy {
   display: grid;
   gap: 14px;
   align-content: center;
 }
 
-.picaptain-badge {
+.picpin-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   margin: 0;
   width: fit-content;
   border-radius: 999px;
@@ -1443,13 +1446,18 @@ body {
   background: rgba(57, 197, 187, 0.13);
   color: #b1f4ee;
   padding: 7px 12px;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 800;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 
-.picaptain-copy h2 {
+.picpin-logo {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.picpin-copy h2 {
   margin: 0;
   max-width: 10ch;
   font-family: "Space Grotesk", "Manrope", sans-serif;
@@ -1462,27 +1470,27 @@ body {
   color: transparent;
 }
 
-.picaptain-subtitle {
+.picpin-subtitle {
   margin: 0;
   color: #c9e8ff;
   font-size: clamp(18px, 2vw, 24px);
   font-weight: 700;
 }
 
-.picaptain-desc {
+.picpin-desc {
   margin: 0;
   max-width: 58ch;
   color: var(--text-sub);
   line-height: 1.78;
 }
 
-.picaptain-pill-list {
+.picpin-pill-list {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
 }
 
-.picaptain-pill-list span {
+.picpin-pill-list span {
   border-radius: 999px;
   border: 1px solid rgba(126, 152, 184, 0.3);
   background: rgba(255, 255, 255, 0.04);
@@ -1492,7 +1500,7 @@ body {
   font-weight: 800;
 }
 
-.picaptain-feature-list {
+.picpin-feature-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px 18px;
@@ -1501,12 +1509,12 @@ body {
   list-style: none;
 }
 
-.picaptain-feature-item {
+.picpin-feature-item {
   position: relative;
   padding-left: 16px;
 }
 
-.picaptain-feature-item::before {
+.picpin-feature-item::before {
   content: "";
   position: absolute;
   left: 0;
@@ -1518,21 +1526,21 @@ body {
   box-shadow: 0 0 14px rgba(57, 197, 187, 0.7);
 }
 
-.picaptain-feature-item h3 {
+.picpin-feature-item h3 {
   margin: 0;
   color: #edf7ff;
   font-size: 15px;
   line-height: 1.35;
 }
 
-.picaptain-feature-item p {
+.picpin-feature-item p {
   margin: 5px 0 0;
   color: var(--text-sub);
   font-size: 13px;
   line-height: 1.62;
 }
 
-.picaptain-actions {
+.picpin-actions {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -1540,7 +1548,7 @@ body {
   margin-top: 6px;
 }
 
-.picaptain-preview {
+.picpin-preview {
   position: relative;
   margin: 0;
   border-radius: 24px;
@@ -1551,7 +1559,7 @@ body {
   transform: rotate(1deg);
 }
 
-.picaptain-preview::after {
+.picpin-preview::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -1559,12 +1567,12 @@ body {
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), transparent 26%);
 }
 
-.picaptain-preview img {
+.picpin-preview img {
   width: 100%;
   display: block;
 }
 
-.picaptain-preview figcaption {
+.picpin-preview figcaption {
   display: grid;
   gap: 5px;
   padding: 14px 16px 16px;
@@ -1573,12 +1581,12 @@ body {
     rgba(7, 13, 24, 0.9);
 }
 
-.picaptain-preview figcaption strong {
+.picpin-preview figcaption strong {
   color: #edf7ff;
   font-size: 15px;
 }
 
-.picaptain-preview figcaption span {
+.picpin-preview figcaption span {
   color: var(--text-sub);
   font-size: 13px;
   line-height: 1.6;
@@ -1763,7 +1771,7 @@ body {
     grid-template-columns: 1fr;
   }
 
-  .picaptain-page {
+  .picpin-page {
     grid-template-columns: 1fr;
   }
 
@@ -1776,7 +1784,7 @@ body {
     flex-direction: column;
   }
 
-  .picaptain-copy h2 {
+  .picpin-copy h2 {
     max-width: 13ch;
   }
 }
@@ -1852,7 +1860,7 @@ body {
     font-size: clamp(22px, 8vw, 30px);
   }
 
-  .picaptain-page {
+  .picpin-page {
     padding: 18px;
   }
 
@@ -1866,15 +1874,15 @@ body {
     white-space: normal;
   }
 
-  .picaptain-copy h2 {
+  .picpin-copy h2 {
     font-size: clamp(34px, 12vw, 48px);
   }
 
-  .picaptain-feature-list {
+  .picpin-feature-list {
     grid-template-columns: 1fr;
   }
 
-  .picaptain-preview {
+  .picpin-preview {
     transform: none;
   }
 

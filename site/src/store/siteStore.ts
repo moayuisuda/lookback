@@ -5,7 +5,7 @@ export const LATEST_RELEASE_API =
   "https://api.github.com/repos/moayuisuda/lookback-release/releases/latest";
 export const LATEST_RELEASE_PAGE =
   "https://github.com/moayuisuda/lookback-release/releases/latest";
-export const PICAPTAIN_RELEASE_API =
+export const PICPIN_RELEASE_API =
   "https://api.github.com/repos/moayuisuda/OnlyRef/releases/latest";
 const COMMAND_MARKET_TREE_API =
   "https://api.github.com/repos/moayuisuda/lookback/git/trees/main?recursive=1";
@@ -22,7 +22,7 @@ const LOOKBACK_IMPORT_DEEP_LINK = "lookback://import-command";
 const LOOKBACK_IMPORT_FALLBACK_MS = 1800;
 const DEVELOPER_DOC_COPIED_VISIBLE_MS = 1800;
 
-export type SiteRoute = "/" | "/market" | "/developer" | "/picaptain";
+export type SiteRoute = "/" | "/market" | "/developer" | "/picpin";
 type DeveloperDocId = keyof typeof DEVELOPER_DOC_URLS;
 
 type ReleaseAsset = {
@@ -94,10 +94,10 @@ type SiteState = {
   developerDocCopyingId: DeveloperDocId | null;
   developerDocCopiedId: DeveloperDocId | null;
   developerDocCopyErrorId: DeveloperDocId | null;
-  picaptainRelease: LatestRelease | null;
-  picaptainReleaseVersion: string;
-  picaptainReleasePage: string;
-  picaptainDownloadUrl: string;
+  picpinRelease: LatestRelease | null;
+  picpinReleaseVersion: string;
+  picpinReleasePage: string;
+  picpinDownloadUrl: string;
 };
 
 export const siteState = proxy<SiteState>({
@@ -114,10 +114,10 @@ export const siteState = proxy<SiteState>({
   developerDocCopyingId: null,
   developerDocCopiedId: null,
   developerDocCopyErrorId: null,
-  picaptainRelease: null,
-  picaptainReleaseVersion: "1.0.0",
-  picaptainReleasePage: "https://github.com/moayuisuda/OnlyRef/releases/tag/v1.0.0",
-  picaptainDownloadUrl: "https://xget.xi-xu.me/gh/moayuisuda/OnlyRef/releases/download/v1.0.0/PiCaptain.Setup.1.0.0.exe",
+  picpinRelease: null,
+  picpinReleaseVersion: "",
+  picpinReleasePage: "https://github.com/moayuisuda/OnlyRef/releases/latest",
+  picpinDownloadUrl: "https://github.com/moayuisuda/OnlyRef/releases/latest",
 });
 
 function normalizeVersion(tagName: string) {
@@ -176,7 +176,7 @@ function toLocalRoute(hash: string): SiteRoute {
   const normalized = hash.replace(/^#/, "").replace(/\/+$/, "");
   if (normalized === "/market") return "/market";
   if (normalized === "/developer") return "/developer";
-  if (normalized === "/picaptain") return "/picaptain";
+  if (normalized === "/picpin") return "/picpin";
   return "/";
 }
 
@@ -661,9 +661,9 @@ export const siteActions = {
       return null;
     }
   },
-  async loadPiCaptainRelease() {
+  async loadPicPinRelease() {
     try {
-      const resp = await fetch(PICAPTAIN_RELEASE_API);
+      const resp = await fetch(PICPIN_RELEASE_API);
       if (!resp.ok) return null;
       const raw = (await resp.json()) as LatestReleaseApi;
       const release: LatestRelease = {
@@ -674,15 +674,15 @@ export const siteActions = {
       const version = normalizeVersion(release.tagName);
       const asset = siteActions.pickWindowsAsset(release.assets);
       const downloadPage = release.htmlUrl;
-      siteState.picaptainRelease = release;
-      siteState.picaptainReleaseVersion = version;
-      siteState.picaptainReleasePage = downloadPage;
+      siteState.picpinRelease = release;
+      siteState.picpinReleaseVersion = version;
+      siteState.picpinReleasePage = downloadPage;
       if (asset) {
-        siteState.picaptainDownloadUrl = resolveMirrorDownloadUrl(
+        siteState.picpinDownloadUrl = resolveMirrorDownloadUrl(
           asset.browser_download_url,
         );
       } else {
-        siteState.picaptainDownloadUrl = downloadPage;
+        siteState.picpinDownloadUrl = downloadPage;
       }
       return release;
     } catch {
