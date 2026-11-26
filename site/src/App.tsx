@@ -451,10 +451,10 @@ function App() {
             aria-labelledby="picpin-title"
           >
             <div className="picpin-copy">
-              <p className="picpin-badge">
+              <div className="picpin-brand">
                 <img src="/picpin.svg" className="picpin-logo" alt="" aria-hidden="true" />
-                {t("picpin.badge")}
-              </p>
+                {t("picpin.brand")}
+              </div>
               <h2 id="picpin-title">{t("picpin.title")}</h2>
               <p className="picpin-subtitle">{t("picpin.subtitle")}</p>
               <p className="picpin-desc">{t("picpin.desc")}</p>

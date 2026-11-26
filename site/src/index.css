@@ -1435,19 +1435,14 @@ body {
   align-content: center;
 }
 
-.picpin-badge {
+.picpin-brand {
   display: inline-flex;
   align-items: center;
   gap: 8px;
   margin: 0;
-  width: fit-content;
-  border-radius: 999px;
-  border: 1px solid rgba(57, 197, 187, 0.38);
-  background: rgba(57, 197, 187, 0.13);
-  color: #b1f4ee;
-  padding: 7px 12px;
-  font-size: 14px;
-  font-weight: 800;
+  color: var(--text-main);
+  font-size: 20px;
+  font-weight: 600;
   letter-spacing: 0.02em;
 }
 

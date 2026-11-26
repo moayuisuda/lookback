@@ -8,8 +8,8 @@ export const zh = {
   'nav.developer': '开发者',
   'nav.picpin': 'PicPin',
 
-  'hero.badge': '素材整理画布',
-  'hero.title': '在一个画布中整理、参考视觉素材',
+  'hero.badge': '图片整理画布',
+  'hero.title': '在一个画布中整理、参考图片',
   'hero.subtitle': '适用于 画师、设计师、视觉工作者。',
   'hero.desc':
     'LookBack 将图片导入、布局、检索、分析与导出串联到同一流程中，减少重复操作和上下文切换。',
@@ -38,9 +38,9 @@ export const zh = {
   'feature.3.title': '图片分析',
   'feature.3.desc': '自动提取主题色板，色调热力图帮助分析你与大师的黑白关系差异。',
   'feature.4.title': '多方式导入',
-  'feature.4.desc': '支持网页图片与本地文件导入，混合来源统一管理，减少素材整理成本。',
+  'feature.4.desc': '支持网页图片与本地文件导入，混合来源统一管理，减少图片整理成本。',
   'feature.5.title': '多维度搜索',
-  'feature.5.desc': '支持色调搜索、颜色搜索与文字搜索，快速定位目标素材，降低检索阻力。',
+  'feature.5.desc': '支持色调搜索、颜色搜索与文字搜索，快速定位目标图片，降低检索阻力。',
   'feature.6.title': '穿透模式与置顶模式',
   'feature.6.desc': '在不同场景间自由切换窗口行为，保证工具始终在你需要的位置。',
   'feature.6.shortcut.0': '穿透模式切换：Cmd/Ctrl + I（可在应用设置中修改）',
@@ -57,19 +57,19 @@ export const zh = {
   'download.step.2.title': '02 · 安装',
   'download.step.2.desc': '双击安装程序，根据安装向导完成安装。',
   'download.step.3.title': '03 · 启动',
-  'download.step.3.desc': '首次启动后即可导入素材，开始布局、分析与导出。',
+  'download.step.3.desc': '首次启动后即可导入图片，开始布局、分析与导出。',
   'download.faq.title': '安装 FAQ',
   'download.faq.desc': '如果安装或启动时被系统拦截，可按下面步骤处理。',
   'download.faq.win.title': 'win：提示风险',
   'download.faq.win.step.1': '如果提示风险，点击「更多信息」。',
   'download.faq.win.step.2': '接着点击「仍要打开」。',
 
-  'picpin.pageTitle': 'PicPin · 智能素材收集助手',
-  'picpin.badge': 'PicPin',
-  'picpin.title': '你的智能素材收集助手',
+  'picpin.pageTitle': 'PicPin · 智能图片收集助手',
+  'picpin.brand': 'PicPin',
+  'picpin.title': '你的智能图片收集助手',
   'picpin.subtitle': '纯本地 · 文字索引 · 语义搜索',
   'picpin.desc':
-    'PicPin 面向灵感图、参考图和项目素材的日常收集：图片保存在本地文件系统中，生成可文字搜索的索引，并通过语义搜索快速找回“像这个感觉”的素材。',
+    'PicPin 面向灵感图、参考图和项目图片的日常收集：图片保存在本地文件系统中，生成可文字搜索的索引，并通过语义搜索快速找回“像这个感觉”的图片。',
   'picpin.pillAria': 'PicPin 核心能力',
   'picpin.pill.local': '纯本地',
   'picpin.pill.tag': '文字索引',
@@ -77,20 +77,20 @@ export const zh = {
   'picpin.featureAria': 'PicPin 功能点',
   'picpin.feature.daily.title': '日常一键收集',
   'picpin.feature.daily.desc':
-    '灵感图、参考图和项目素材随手归档，本地沉淀成可持续增长的个人素材库。',
+    '灵感图、参考图和项目图片随手归档，本地沉淀成可持续增长的个人图片库。',
   'picpin.feature.colorTone.title': '色调搜图',
   'picpin.feature.colorTone.desc':
-    '按画面主色与色彩倾向检索，快速找出同一色彩氛围的素材。',
+    '按画面主色与色彩倾向检索，快速找出同一色彩氛围的图片。',
   'picpin.feature.valueTone.title': '调子搜图',
   'picpin.feature.valueTone.desc':
     '依据明暗关系与黑白调子查找图片，更适合对比构图、光影和画面节奏。',
   'picpin.feature.imageSearch.title': '以图搜图',
   'picpin.feature.imageSearch.desc':
-    '用一张参考图发起相似素材检索，按视觉语义找回接近的内容。',
+    '用一张参考图发起相似图片检索，按视觉语义找回接近的内容。',
   'picpin.download': '下载 Windows',
-  'picpin.imageAlt': 'PicPin 素材收集界面预览',
-  'picpin.previewTitle': '把素材变成可搜索的灵感库',
-  'picpin.previewDesc': '收集、索引、召回都在本地完成，适合长期沉淀个人素材资产。',
+  'picpin.imageAlt': 'PicPin 图片收集界面预览',
+  'picpin.previewTitle': '把图片变成可搜索的灵感库',
+  'picpin.previewDesc': '收集、索引、召回都在本地完成，便于长期整理与保存图片。',
 
   'commandMarket.badge': '命令市场',
   'commandMarket.title': '拓展画布能力',
@@ -139,7 +139,7 @@ export const zh = {
   'developer.note':
     '只是想试试？先做一个简单工具。以后需要与外部软件或服务联动时，再把它扩展成复杂插件。',
 
-  'footer.line': 'LookBack · 素材整理画布',
+  'footer.line': 'LookBack · 图片整理画布',
   'footer.contact': '联系邮箱：ahhcr68@gmail.com',
   'footer.qqGroup': '加入 QQ 群',
   'footer.sponsor': '赞助 LookBack',
@@ -156,8 +156,8 @@ export const en = {
   'nav.developer': 'Developer',
   'nav.picpin': 'PicPin',
 
-  'hero.badge': 'Assets Organization Canvas',
-  'hero.title': 'Organize visual assets in one canvas',
+  'hero.badge': 'Image Organization Canvas',
+  'hero.title': 'Organize visual images in one canvas',
   'hero.subtitle': 'For illustrators, designers, and visual workers.',
   'hero.desc':
     'LookBack connects import, layout, search, analysis, and export in one flow to reduce repeated steps and context switching.',
@@ -187,11 +187,11 @@ export const en = {
   'feature.2.shortcut.0': 'Restore anchors: Cmd/Ctrl + 1 / 2 / 3',
   'feature.2.shortcut.1': 'Save anchors: Cmd/Ctrl + Shift + 1 / 2 / 3',
   'feature.3.title': 'Image Analysis',
-  'feature.3.desc': 'Built-in tone analysis and moodboard export help turn visual assets into usable output.',
+  'feature.3.desc': 'Built-in tone analysis and moodboard export help turn visual images into usable output.',
   'feature.4.title': 'Multi-Source Import',
-  'feature.4.desc': 'Import from web pages and local files in one stream, then manage all assets with a unified workflow.',
+  'feature.4.desc': 'Import from web pages and local files in one stream, then manage all images with a unified workflow.',
   'feature.5.title': 'Multi-Dimensional Search',
-  'feature.5.desc': 'Find assets by tone, color, or text with low friction and high recall.',
+  'feature.5.desc': 'Find images by tone, color, or text with low friction and high recall.',
   'feature.6.title': 'Pass-Through and Always-on-Top Modes',
   'feature.6.desc': 'Switch window behavior by context so your tool stays exactly where your attention needs it.',
   'feature.6.shortcut.0': 'Toggle pass-through mode: Cmd/Ctrl + I (customizable in app settings)',
@@ -210,19 +210,19 @@ export const en = {
   'download.step.2.desc':
     'Run the installer and follow the setup guide.',
   'download.step.3.title': '03 · Launch',
-  'download.step.3.desc': 'After first launch, import assets and start layout, analysis, and export.',
+  'download.step.3.desc': 'After first launch, import images and start layout, analysis, and export.',
   'download.faq.title': 'Install FAQ',
   'download.faq.desc': 'If install or launch is blocked by the system, follow these steps.',
   'download.faq.win.title': 'win: Security warning',
   'download.faq.win.step.1': 'If a risk warning appears, click "More info".',
   'download.faq.win.step.2': 'Then click "Run anyway".',
 
-  'picpin.pageTitle': 'PicPin · Your intelligent asset collection assistant',
-  'picpin.badge': 'PicPin',
-  'picpin.title': 'Your intelligent asset collection assistant',
+  'picpin.pageTitle': 'PicPin · Your intelligent image collection assistant',
+  'picpin.brand': 'PicPin',
+  'picpin.title': 'Your intelligent image collection assistant',
   'picpin.subtitle': 'Local-first · Text indexes · Semantic search',
   'picpin.desc':
-    'PicPin is built for collecting inspiration images, references, and project assets. Files stay on your machine, text-searchable indexes are generated, and semantic search helps you rediscover assets by intent and feeling.',
+    'PicPin is built for collecting inspiration images, references, and project images. Files stay on your machine, text-searchable indexes are generated, and semantic search helps you rediscover images by intent and feeling.',
   'picpin.pillAria': 'PicPin core capabilities',
   'picpin.pill.local': 'Local-first',
   'picpin.pill.tag': 'Text indexes',
@@ -230,21 +230,21 @@ export const en = {
   'picpin.featureAria': 'PicPin features',
   'picpin.feature.daily.title': 'Daily Collection',
   'picpin.feature.daily.desc':
-    'Drop inspiration, references, and project assets into a local library that grows with daily work.',
+    'Drop inspiration, references, and project images into a local library that grows with daily work.',
   'picpin.feature.colorTone.title': 'Color Tone Search',
   'picpin.feature.colorTone.desc':
-    'Search by dominant colors and palette direction to find assets with the same visual mood.',
+    'Search by dominant colors and palette direction to find images with the same visual mood.',
   'picpin.feature.valueTone.title': 'Value Tone Search',
   'picpin.feature.valueTone.desc':
     'Find images by light-dark structure and tonal relationships for composition, lighting, and rhythm checks.',
   'picpin.feature.imageSearch.title': 'Image-to-Image Search',
   'picpin.feature.imageSearch.desc':
-    'Start from a reference image and recall nearby assets through visual semantic similarity.',
+    'Start from a reference image and recall nearby images through visual semantic similarity.',
   'picpin.download': 'Download Windows',
-  'picpin.imageAlt': 'PicPin asset collection interface preview',
-  'picpin.previewTitle': 'Turn loose assets into a searchable inspiration library',
+  'picpin.imageAlt': 'PicPin image collection interface preview',
+  'picpin.previewTitle': 'Turn loose images into a searchable inspiration library',
   'picpin.previewDesc':
-    'Collect, index, and recall assets locally, then grow a personal material archive over time.',
+    'Collect, index, and recall images locally, then grow a personal image library over time.',
 
   'commandMarket.badge': 'Command Market',
   'commandMarket.title': 'Expand Canvas Capabilities',
@@ -297,7 +297,7 @@ export const en = {
   'developer.note':
     'Just trying things out? Start with a simple tool. Expand it into a complex plugin when it needs to connect with external software or services.',
 
-  'footer.line': 'LookBack · Assets Organization Canvas',
+  'footer.line': 'LookBack · Image Organization Canvas',
   'footer.contact': 'Contact: ahhcr68@gmail.com',
   'footer.qqGroup': 'Join QQ Group',
   'footer.sponsor': 'Sponsor LookBack',
