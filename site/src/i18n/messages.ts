@@ -69,7 +69,7 @@ export const zh = {
   'picpin.title': '你的智能图片收集助手',
   'picpin.subtitle': '纯本地 · 文字索引 · 语义搜索',
   'picpin.desc':
-    'PicPin 面向灵感图、参考图和项目图片的日常收集：图片保存在本地文件系统中，生成可文字搜索的索引，并通过语义搜索快速找回“像这个感觉”的图片。',
+    'PicPin 是 Lookback 的好搭档。它是一个用于收藏图片的小卡片，让你日常收集的图片不再吃灰。',
   'picpin.pillAria': 'PicPin 核心能力',
   'picpin.pill.local': '纯本地',
   'picpin.pill.tag': '文字索引',
@@ -77,7 +77,7 @@ export const zh = {
   'picpin.featureAria': 'PicPin 功能点',
   'picpin.feature.daily.title': '日常一键收集',
   'picpin.feature.daily.desc':
-    '灵感图、参考图和项目图片随手归档，本地沉淀成可持续增长的个人图片库。',
+    '喜欢的图片随手收藏，在本地轻松整理成个人图片库。',
   'picpin.feature.colorTone.title': '色调搜图',
   'picpin.feature.colorTone.desc':
     '按画面主色与色彩倾向检索，快速找出同一色彩氛围的图片。',
@@ -86,10 +86,10 @@ export const zh = {
     '依据明暗关系与黑白调子查找图片，更适合对比构图、光影和画面节奏。',
   'picpin.feature.imageSearch.title': '以图搜图',
   'picpin.feature.imageSearch.desc':
-    '用一张参考图发起相似图片检索，按视觉语义找回接近的内容。',
+    '用一张图片发起相似图片检索，按视觉语义找回接近的内容。',
   'picpin.download': '下载 Windows',
   'picpin.imageAlt': 'PicPin 图片收集界面预览',
-  'picpin.previewTitle': '把图片变成可搜索的灵感库',
+  'picpin.previewTitle': '极简的图片收藏方案',
   'picpin.previewDesc': '收集、索引、召回都在本地完成，便于长期整理与保存图片。',
 
   'commandMarket.badge': '命令市场',
@@ -222,7 +222,7 @@ export const en = {
   'picpin.title': 'Your intelligent image collection assistant',
   'picpin.subtitle': 'Local-first · Text indexes · Semantic search',
   'picpin.desc':
-    'PicPin is built for collecting inspiration images, references, and project images. Files stay on your machine, text-searchable indexes are generated, and semantic search helps you rediscover images by intent and feeling.',
+    'PicPin is a great companion to Lookback. A little card for collecting images, it keeps your everyday finds from gathering dust.',
   'picpin.pillAria': 'PicPin core capabilities',
   'picpin.pill.local': 'Local-first',
   'picpin.pill.tag': 'Text indexes',
@@ -230,7 +230,7 @@ export const en = {
   'picpin.featureAria': 'PicPin features',
   'picpin.feature.daily.title': 'Daily Collection',
   'picpin.feature.daily.desc':
-    'Drop inspiration, references, and project images into a local library that grows with daily work.',
+    'Save images you like and easily organize them into a personal library on your machine.',
   'picpin.feature.colorTone.title': 'Color Tone Search',
   'picpin.feature.colorTone.desc':
     'Search by dominant colors and palette direction to find images with the same visual mood.',
@@ -239,10 +239,10 @@ export const en = {
     'Find images by light-dark structure and tonal relationships for composition, lighting, and rhythm checks.',
   'picpin.feature.imageSearch.title': 'Image-to-Image Search',
   'picpin.feature.imageSearch.desc':
-    'Start from a reference image and recall nearby images through visual semantic similarity.',
+    'Start from an image and find similar images through visual semantic search.',
   'picpin.download': 'Download Windows',
   'picpin.imageAlt': 'PicPin image collection interface preview',
-  'picpin.previewTitle': 'Turn loose images into a searchable inspiration library',
+  'picpin.previewTitle': 'A minimalist way to collect images',
   'picpin.previewDesc':
     'Collect, index, and recall images locally, then grow a personal image library over time.',
 
